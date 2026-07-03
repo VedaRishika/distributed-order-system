@@ -333,7 +333,4 @@ This project demonstrates practical experience with:
 
 VedaRishika Reddy Nalla
 
-Master's in Computer Science
-University of Cincinnati
-
 Actively seeking Software Engineering opportunities focused on backend systems, distributed architectures, and cloud-native development.
